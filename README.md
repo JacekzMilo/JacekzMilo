@@ -9,7 +9,7 @@ Portfolio: [itntoit.dev](https://itntoit.dev)
 | Project | What it is | Links |
 |---|---|---|
 | **Dynamic Filters** | AI product filters for online shops (B2B SaaS, pre-launch) | [Showcase](https://github.com/JacekzMilo/dynamic-filters) · [Demo](https://demo.itntoit.dev) |
-| **infobubble** | Maps your information bubble (in production) | [Showcase](https://github.com/JacekzMilo/infobubble) · [App](https://infobubble.itntoit.dev) |
+| **infobubble** | Maps your information bubble (in production) | [Showcase](https://github.com/JacekzMilo/infobubble) |
 | **Bank data platform** | Open banking + ML on Google Cloud | [Showcase](https://github.com/JacekzMilo/Bank_app) |
 | **Web portfolio** | Django portfolio, self-hosted | [Showcase](https://github.com/JacekzMilo/Web-portfolio) · [Site](https://itntoit.dev) |
 | **Homelab** | Self-hosted platform on Proxmox and ZFS, run like production | Showcase coming soon |
